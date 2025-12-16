@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retosfera</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f8f6;
+            color: #333;
+        }
+        header {
+            background-color: #2e8b57;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #1f6f45;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 30px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h2 {
+            color: #2e8b57;
+        }
+        .reto {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid #2e8b57;
+        }
+        footer {
+            background-color: #1f6f45;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Retosfera</h1>
+        <p>Innovación y sostenibilidad desde la Formación Profesional</p>
+    </header>
+
+    <nav>
+        <a href="#que-es">¿Qué es Retosfera?</a>
+        <a href="#retos">Retos</a>
+        <a href="#participa">Participa</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <section id="que-es">
+        <h2>¿Qué es Retosfera?</h2>
+        <p>
+            Retosfera es un proyecto educativo en el que el alumnado de Formación Profesional
+            trabaja en retos reales relacionados con la sostenibilidad, el medio ambiente y la
+            economía circular, desarrollando soluciones innovadoras y responsables.
+        </p>
+    </section>
+
+    <section id="retos">
+        <h2>Retos de Sostenibilidad</h2>
+
+        <div class="reto">
+            <h3>🌱 Reducción de residuos</h3>
+            <p>Diseñar soluciones para reducir el uso de plásticos en centros educativos y empresas.</p>
+        </div>
+
+        <div class="reto">
+            <h3>⚡ Eficiencia energética</h3>
+            <p>Propuestas para mejorar el consumo energético y el uso de energías renovables.</p>
+        </div>
+
+        <div class="reto">
+            <h3>🚲 Movilidad sostenible</h3>
+            <p>Ideas para fomentar el transporte sostenible en entornos urbanos.</p>
+        </div>
+    </section>
+
+    <section id="participa">
+        <h2>¿Cómo participar?</h2>
+        <p>
+            Los alumnos y alumnas pueden participar formando equipos, eligiendo un reto y
+            desarrollando una solución práctica que será evaluada por docentes y colaboradores.
+        </p>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>
+            📧 Email: info@retosfera.es <br>
+            📍 Centro de Formación Profesional <br>
+            📞 Teléfono: 123 456 789
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2025 Retosfera - Proyecto educativo de sostenibilidad</p>
+    </footer>
+
+</body>
+</html>
